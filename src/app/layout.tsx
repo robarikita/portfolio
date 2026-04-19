@@ -6,7 +6,7 @@ import Navbar from "./components/Navbar";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "YourName - Full Stack Developer",
+  title: "Roba Rikita - Full Stack Developer",
   description: "Full stack developer portfolio showcasing my projects and skills",
 };
 

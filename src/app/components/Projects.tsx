@@ -5,7 +5,7 @@ export default function Projects() {
       description: "A modern developer portfolio built with Next.js and Tailwind CSS. Features responsive design and dark mode.",
       tech: ["Next.js", "TypeScript", "Tailwind"],
       github: "https://github.com/robarikita/portfolio",
-      live: "#",
+      live: "https://portfolio-rho-two-z1lroc87uc.vercel.app/",
     },
     {
       title: "E-Commerce Platform",
