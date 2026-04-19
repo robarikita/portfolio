@@ -29,3 +29,22 @@ html.dark .from-blue-50 {
 html.dark .to-indigo-100 {
   --tw-gradient-to: #312e81 !important;
 }
+html {
+  scroll-behavior: smooth;
+}
+
+/* Simple fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.8s ease-out;
+}

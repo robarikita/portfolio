@@ -8,11 +8,21 @@ export default function Navbar() {
           <span className="text-xl font-bold text-gray-900 dark:text-white">
             Roba Rikita
           </span>
-          <div className="flex gap-6 items-center">
-            <a href="#home" className="text-gray-600 hover:text-gray-900 dark:text-gray-300 dark:hover:text-white">Home</a>
-            <a href="#projects" className="text-gray-600 hover:text-gray-900 dark:text-gray-300 dark:hover:text-white">Projects</a>
-            <a href="#contact" className="text-gray-600 hover:text-gray-900 dark:text-gray-300 dark:hover:text-white">Contact</a>
+          <div className="hidden md:flex gap-6 items-center">
+            <a href="#home" className="text-gray-600 hover:text-gray-900 dark:text-gray-300 dark:hover:text-white transition-colors">Home</a>
+            <a href="#about" className="text-gray-600 hover:text-gray-900 dark:text-gray-300 dark:hover:text-white transition-colors">About</a>
+            <a href="#skills" className="text-gray-600 hover:text-gray-900 dark:text-gray-300 dark:hover:text-white transition-colors">Skills</a>
+            <a href="#projects" className="text-gray-600 hover:text-gray-900 dark:text-gray-300 dark:hover:text-white transition-colors">Projects</a>
+            <a href="#contact" className="text-gray-600 hover:text-gray-900 dark:text-gray-300 dark:hover:text-white transition-colors">Contact</a>
             <ThemeToggle />
+          </div>
+
+          {/* Mobile menu button - simplified */}
+          <div className="md:hidden flex items-center gap-4">
+            <ThemeToggle />
+            <button className="text-gray-600 dark:text-gray-300">
+              ☰
+            </button>
           </div>
         </div>
       </div>
