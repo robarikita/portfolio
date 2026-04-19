@@ -32,7 +32,6 @@ export default function Home() {
           </div>
         </div>
       </main>
-
       <Projects />
             <Contact />
 
